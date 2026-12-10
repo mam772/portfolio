@@ -38,6 +38,14 @@ The baseline design was analyzed in ANSYS Mechanical using a fixed support on th
 | Maximum deformation (in) | 0.46303 | 0.46647 |
 | Maximum principal stress (ksi) | 166.07 | 126.76 |
 
+![Baseline Deformation]({{ site.baseurl }}/assets/images/Baseline_Deformation.png)
+
+![Baseline Stress]({{ site.baseurl }}/assets/images/Baseline_Stress.png)
+
+![Baseline Refined Deformation]({{ site.baseurl }}/assets/images/Baseline_Refined_Deformation.png)
+
+![Baseline Refined Stress]({{ site.baseurl }}/assets/images/Baseline_Refined_Stress.png)
+
 ### 5.1.2 Questions
 
 1. The max normal stress calculated using MATLAB was 35.56 ksi, while the refined FEM analysis was 126.76 ksi. The FEM result was higher because the analytical calculations assumed a cantilever beam and didn't account for stress concentrations near the square drive. The max stress was sensitive to the mesh size.
@@ -58,6 +66,8 @@ The baseline geometry was modified using ANSYS Discovery. The lever arm was incr
 | Width | 0.45 in |
 | Thickness | 0.50 in |
 | Square drive | 3/8 in |
+
+![Improved CAD Model]({{ site.baseurl }}/assets/images/Torque_Wrench_Improved.png)
 
 #### Material Selection
 
@@ -95,6 +105,10 @@ The improved design satisfies all four analytical design requirements.
 |---|---:|---:|
 | Maximum normal stress (ksi) | 35.56 | 143.02 |
 | Maximum deformation (in) | 1.152 | 1.2282 |
+
+![Improved Deformation]({{ site.baseurl }}/assets/images/Improved_Deformation.png)
+
+![Improved Stress]({{ site.baseurl }}/assets/images/Improved_Stress.png)
 
 The improved design satisfies the minimum deflection requirement of 1 inch. The high localized stress near the square drive indicates that further design improvements and stress analysis should be done to verify the safety factors.
 
