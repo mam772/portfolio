@@ -93,6 +93,8 @@ AISI 4340 steel, oil quenched and tempered at 540 degrees Celsius, was selected 
 
 A fixed support was applied to the upper 0.4 inches of the square drive. A lateral force of 23.077 lbf was applied at the end of the handle in the X-direction to produce a torque of 600 in-lbf.
 
+![Loading and Boundary Conditions]({{ site.baseurl }}/assets/images/Improved_Loading.png)
+
 #### Analytical Results
 
 | Parameter | Result |
