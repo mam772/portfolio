@@ -4,7 +4,7 @@ title: Torque Wrench Design
 description: MAE 3270 Final Design Project
 technology: MATLAB, ANSYS, Granta EduPack
 featured: true
-image: /assests/images/Improved_Deformation.png
+image: /assets/images/Improved_Deformation.png
 imagealt: Improved torque wrench deformation analysis
 ---
 
